@@ -1,0 +1,12 @@
+cff-version: "1.2.0"
+message: "Please cite the research manuscripts with the full commit hash and the title of the paper used."
+title: "Nontrivial common zeros of a quadratic form and a cubic form in at least 14 variables over Q_p for every prime p ≥ 5"
+authors:
+  - name: "SatoriYoukai"
+url: "https://github.com/SatoriYoukai/quadratic-cubic-p-ge-5"
+preferred-citation:
+  type: unpublished
+  authors:
+    - name: "SatoriYoukai"
+  title: "Nontrivial common zeros of a quadratic form and a cubic form in at least 14 variables over Q_p for every prime p ≥ 5"
+  url: "https://github.com/SatoriYoukai/quadratic-cubic-p-ge-5"
